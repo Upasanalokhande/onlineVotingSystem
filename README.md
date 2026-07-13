@@ -29,8 +29,6 @@ The Online Voting System is a Java-based web application that allows voters to c
 - .project
 - .classpath
 
-## Database
-Import the `Evoting 20221001 2244.sql` file into MySQL before running the project.
 
 ## Developed By
 Upasana Lokhande
